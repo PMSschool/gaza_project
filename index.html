@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>login</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/index_login.css">
+  <link rel="stylesheet" href="css/all.min.css">
+
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="login-page d-flex">
+    <a href=""
+      class="logo position-absolute d-flex justify-content-center align-items-center gap-2 text-black text-decoration-none ">
+      <h1>GazaKidMindCanvas</h1>
+      <img src="images/Auth/Asessts/image 8.png" alt="">
+    </a>
+    <div class="col-6 login d-flex justify-content-center align-items-center">
+      <div class="content">
+        <div class="container">
+          <div class="text">
+            <h3>تسجيل الدخول إلى حسابك</h3>
+            <p>مرحبًا بك، سجّل الدخول للمتابعة</p>
+          </div>
+          <div class="error"></div>
+          <form action="" class="d-flex flex-column gap-2">
+            <input type="email" name="" id="loginEmail" class="form-control" placeholder="البريد الالكتروني" required
+              value="user1@gmail.com">
+            <input type="password" name="" id="loginPassword" class="form-control" placeholder="................."
+              required>
+            <div class="check d-flex justify-content-between">
+              <div class="remmber-me d-flex align-items-center gap-2">
+                <input type="checkbox">
+                <span>تذكرني</span>
+              </div>
+              <span class="forgot">نسيت كلمة المرور؟</span>
+            </div>
+            <button class="submit-input" onclick="saveDataAnsdValidation(event)">تسجيل الدخول</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="col-6 slider d-flex justify-content-center align-items-center">
+      <div class="content">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+          <div class="container d-flex flex-column justify-content-center align-items-center gap-5">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="images/Auth/Asessts/Rectangle 16.png" class="img-fluid d-block" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="images/Auth/Asessts/Rectangle 12.png" class="img-fluid d-block" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="images/Auth/Asessts/401e05be9d8742814eb8a8aaa2bace18d4dedf1b.png" class="img-fluid d-block"
+                  alt="...">
+              </div>
+            </div>
+            <div class="carousel-indicators position-relative">
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+            </div>
+          </div>
+        </div>
+        <div class="text d-flex justify-content-center align-items-center flex-column">
+          <h3>ارفع رسمة الطفل بسهولة من أي جهاز</h3>
+          <p>تعتمد منصتنا على تحليل رسومات الأطفال باعتبارها وسيلة غير لفظية لفهم مشاعرهم.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/index_login.js"></script>
+</body>
+
+</html>

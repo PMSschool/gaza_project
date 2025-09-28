@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit password</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/index_login.css">
+  <link rel="stylesheet" href="css/all.min.css">
+
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="page-3">
+    <div id="error-msg-input">
+      <div class="x-error">
+        <i class="fa-solid fa-x"></i>
+      </div>
+      <span>الرجاء ادخال كلمة المرور بشكل صحيح</span>
+    </div>
+    <div id="error-msg-empty">
+      <div class="x-error">
+        <i class="fa-solid fa-x"></i>
+      </div>
+      <span>الرجاء ادخال كلمة المرور</span>
+    </div>
+    <div class="edit-password col-12 d-flex justify-content-center align-items-center">
+      <div class="content">
+        <div class="container">
+          <div class="text">
+            <h3>إعادة تعيين كلمة المرور</h3>
+            <p>يرجى إدخال عنوان البريد الإلكتروني المرتبط بحسابك، وسنرسل لك رابطًا لإعادة تعيين كلمة المرور.</p>
+          </div>
+          <form action="" class="d-flex flex-column gap-2">
+            <input type="password" name="" id="loginPassword1" class="form-control" placeholder="كلمة المرور الجديدة"
+              required>
+            <input type="password" name="" id="loginPassword2" class="form-control" placeholder="تأكيد كلمة المرور"
+              required>
+            <button class="submit-input" onclick="checkPassword(event)">تحقق</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/login-3.js"></script>
+</body>
+
+</html>
